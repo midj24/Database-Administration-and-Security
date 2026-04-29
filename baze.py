@@ -4,7 +4,7 @@ import json
 connection = conn.connect(
     host="localhost",
     user="root",
-    password="", #uneti svoj password
+    password="1234", 
     database="sakila"
 )
 print("KONEKCIJA ")
